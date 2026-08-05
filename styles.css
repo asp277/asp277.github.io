@@ -694,6 +694,44 @@ details {
   color: var(--ivory);
 }
 
+.castle-stay-card {
+  grid-column: span 2;
+  gap: 18px;
+}
+
+.castle-stay-card > p {
+  max-width: 680px;
+}
+
+.castle-stay-card .room-request {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 18px;
+  border: 1px solid rgba(255, 248, 238, 0.22);
+  border-radius: 8px;
+  background: rgba(255, 248, 238, 0.1);
+}
+
+.castle-stay-card .room-request h4 {
+  margin: 0;
+  color: var(--gold);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.castle-stay-card .room-request ol {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.castle-stay-card dl {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .hotel-card dl {
   margin: 18px 0;
   display: grid;
@@ -924,6 +962,10 @@ details p {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .castle-stay-card {
+    grid-column: 1 / -1;
+  }
+
   .story-moment {
     gap: 36px;
   }
@@ -1098,6 +1140,10 @@ details p {
   .activity-grid,
   .faq-grid,
   .plan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .castle-stay-card dl {
     grid-template-columns: 1fr;
   }
 
